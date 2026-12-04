@@ -1,6 +1,6 @@
 # Engineering provenance and scope
 
-This document explains which features of the original Spring Next Gen architecture were inspected and how they are represented in the independent public implementation. No private source file was copied verbatim into this repository.
+This document explains which features of the original Spring Next Gen architecture were inspected and how they are represented in the independent public implementation. The original root portfolio package is an independent reconstruction. A separate source-derived AI service is now available under `ai-service/` after sanitization; see [its provenance and usage instructions](ai-service/PROVENANCE.md).
 
 | Capability in original private Python project | Public implementation | Scope |
 |---|---|---|
@@ -21,7 +21,7 @@ This document explains which features of the original Spring Next Gen architectu
 
 The original intern project used dedicated analysis modules with LLM-generated structured results and organization-specific decision policies. In the public demonstration, workflow estimates and risk observations are **simplified example algorithms**. They are not the employer's algorithms, pricing policies, output schema or validated production results. The optional Ollama adapters and structured extraction provide technical integration points but have not been benchmarked against the private system.
 
-Internal tender documents, private business data, application integrations, original prompts and other restricted assets remain unpublished because they are associated with the organization. This independent implementation is intended to demonstrate the engineering methods without revealing them.
+Internal tender documents, private business data, commercial policy values, credentials and restricted application integrations remain unpublished. The separate source-derived service uses sanitized generic prompt contracts and configurable public demonstration policies. The root independent implementation is intended to demonstrate the engineering methods without revealing them.
 
 ## Evidence reviewed (private repository)
 

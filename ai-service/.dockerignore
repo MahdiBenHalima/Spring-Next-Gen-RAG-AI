@@ -1,0 +1,6 @@
+.env
+.env.*
+.venv
+storage
+uploads
+**/__pycache__
